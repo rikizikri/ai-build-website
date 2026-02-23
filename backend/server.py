@@ -97,7 +97,7 @@ class ReservationCreate(BaseModel):
     notes: Optional[str] = None
 
 class ReservationUpdate(BaseModel):
-    status: str
+    status: str = Field(..., description="Reservation status")
 
 # ============ AUTH HELPERS ============
 
