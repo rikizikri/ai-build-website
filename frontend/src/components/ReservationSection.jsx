@@ -211,12 +211,12 @@ const ReservationSection = () => {
                 >
                   <SelectValue placeholder="Pilih waktu" />
                 </SelectTrigger>
-                <SelectContent className="bg-[#1E1E1E] border-[#2A2A2A]">
+                <SelectContent className="bg-[#1E1E1E] border-[#2A2A2A] z-[100]">
                   {timeSlots.map((time) => (
                     <SelectItem
                       key={time}
                       value={time}
-                      className="text-white hover:bg-[#2A2A2A] focus:bg-[#2A2A2A] focus:text-white"
+                      className="text-white hover:bg-[#FF5A00]/20 focus:bg-[#FF5A00]/20 focus:text-white cursor-pointer"
                     >
                       {time}
                     </SelectItem>
@@ -241,12 +241,12 @@ const ReservationSection = () => {
                 >
                   <SelectValue placeholder="Pilih jumlah tamu" />
                 </SelectTrigger>
-                <SelectContent className="bg-[#1E1E1E] border-[#2A2A2A]">
+                <SelectContent className="bg-[#1E1E1E] border-[#2A2A2A] z-[100]">
                   {guestOptions.map((num) => (
                     <SelectItem
                       key={num}
                       value={num}
-                      className="text-white hover:bg-[#2A2A2A] focus:bg-[#2A2A2A] focus:text-white"
+                      className="text-white hover:bg-[#FF5A00]/20 focus:bg-[#FF5A00]/20 focus:text-white cursor-pointer"
                     >
                       {num} {num === "1" ? "Orang" : "Orang"}
                     </SelectItem>

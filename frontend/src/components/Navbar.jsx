@@ -35,11 +35,14 @@ const Navbar = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? "bg-[#121212]/95 backdrop-blur-md border-b border-white/10"
+          ? "bg-[#121212]/95 backdrop-blur-lg border-b border-white/10 shadow-lg"
           : "bg-transparent"
       }`}
+      style={{
+        WebkitBackdropFilter: isScrolled ? 'blur(16px)' : 'none',
+      }}
       data-testid="navbar"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
