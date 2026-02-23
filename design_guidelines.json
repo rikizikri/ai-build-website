@@ -1,0 +1,202 @@
+{
+  "project_name": "Ikan Bakar Alin",
+  "theme_strategy": {
+    "mode": "dark_only",
+    "primary_background": "#121212",
+    "secondary_background": "#1A1A1A",
+    "emotional_archetype": "The Performance Pro (with a Culinary Twist)",
+    "vibe": "Cinematic, Smoky, Premium, Appetizing",
+    "description": "A dark, moody aesthetic that mimics the atmosphere of a premium night market or high-end grill house. The UI should feel like it is 'glowing' from the warmth of the charcoal fire."
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display, serif",
+      "weights": ["400", "600", "700", "900"],
+      "usage": "All section titles (H1-H3), Hero text, Feature highlights",
+      "style": "tracking-tight leading-none"
+    },
+    "body": {
+      "family": "Raleway, sans-serif",
+      "weights": ["400", "500", "700"],
+      "usage": "Paragraphs, UI elements, Buttons, Menu descriptions",
+      "style": "tracking-wide leading-relaxed"
+    },
+    "accents": {
+      "family": "Playfair Display, serif",
+      "usage": "Price tags, 'Recommended' badges, Pull quotes",
+      "style": "italic"
+    }
+  },
+  "color_palette": {
+    "base": {
+      "background": "#121212",
+      "surface": "#1E1E1E",
+      "border": "#2A2A2A",
+      "text_primary": "#F5F5F5",
+      "text_secondary": "#A3A3A3"
+    },
+    "brand": {
+      "primary": "#FF5A00",
+      "primary_hover": "#E04F00",
+      "secondary": "#FFB000",
+      "accent": "#FF3B30"
+    },
+    "functional": {
+      "success": "#10B981",
+      "error": "#EF4444",
+      "warning": "#F59E0B",
+      "info": "#3B82F6"
+    },
+    "gradients": {
+      "fire": "linear-gradient(135deg, #FF5A00 0%, #FFB000 100%)",
+      "smoke": "linear-gradient(to bottom, rgba(18,18,18,0) 0%, #121212 100%)",
+      "glass": "rgba(30, 30, 30, 0.6)"
+    }
+  },
+  "layout_system": {
+    "spacing_scale": ["p-4", "p-8", "p-12", "p-16", "p-24", "p-32", "gap-4", "gap-8", "gap-12"],
+    "grid_strategy": "The Bento Grid (Tetris Mode)",
+    "container_width": "max-w-7xl",
+    "rules": [
+      "Mobile First: grid-cols-1 by default.",
+      "Desktop: Mix of col-span-1, col-span-2, and row-span-2 for visual interest.",
+      "Breathing Room: Use py-24 or py-32 for section vertical spacing.",
+      "Asymmetry: Never create a perfectly symmetrical menu grid. Use featured items to break the flow."
+    ]
+  },
+  "component_strategies": {
+    "navbar": {
+      "style": "Glassmorphism",
+      "behavior": "Transparent at top, solid #121212/90 with backdrop-blur-md on scroll",
+      "cta_button": "Solid Brand Primary (#FF5A00) with 'Glow' shadow effect",
+      "logo_text": "Playfair Display, White"
+    },
+    "hero_section": {
+      "type": "Cinematic Fullscreen",
+      "elements": [
+        "Background Image: Dark charcoal grill close-up",
+        "Overlay: Gradient from bottom #121212 up to transparent",
+        "Typography: Massive H1 (text-5xl md:text-7xl) centered or left-aligned",
+        "Motion: Slow parallax on background, text fade-in staggered"
+      ]
+    },
+    "menu_bento": {
+      "card_style": "Dark Surface (#1E1E1E) with 1px border (#2A2A2A)",
+      "hover_effect": "border-orange-500/50 shadow-[0_0_30px_rgba(255,90,0,0.15)] scale-[1.02]",
+      "typography": "Playfair Display for Item Name, Raleway for Description",
+      "price_tag": "Badge style, pill shape, amber text"
+    },
+    "reservation_form": {
+      "style": "Minimalist overlaid on dark texture",
+      "inputs": "bg-transparent border-b border-gray-700 focus:border-orange-500 rounded-none h-12",
+      "validation": "Real-time, red text for errors",
+      "button": "Full width, Fire Gradient"
+    },
+    "reviews": {
+      "style": "Horizontal scroll or Masonry grid",
+      "card": "Glassmorphism (bg-white/5) with 1px border-white/10",
+      "stars": "Text-yellow-400 (Lucide Star Icon)"
+    }
+  },
+  "visual_enhancers": {
+    "textures": "Use subtle noise overlay (opacity 0.03) on the main background to prevent digital flatness.",
+    "shadows": {
+      "glow": "0 0 20px rgba(255, 90, 0, 0.3)",
+      "card": "0 10px 40px -10px rgba(0,0,0,0.5)"
+    },
+    "borders": "1px solid rgba(255,255,255,0.08)",
+    "motion": {
+      "library": "framer-motion",
+      "types": [
+        "Fade In Up (Standard entrance)",
+        "Stagger Children (Lists/Menu)",
+        "Hover Lift (Cards)",
+        "Parallax (Hero Background)"
+      ]
+    }
+  },
+  "image_assets": {
+    "hero_bg": {
+      "url": "https://images.pexels.com/photos/6872130/pexels-photo-6872130.jpeg",
+      "alt": "Chef grilling fresh fish on charcoal fire",
+      "position": "center center",
+      "overlay": "bg-black/60"
+    },
+    "menu_items": [
+      {
+        "url": "https://images.pexels.com/photos/6213713/pexels-photo-6213713.jpeg",
+        "alt": "Signature Grilled Fish",
+        "category": "Main Course"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1605185202667-c6babf0a0490?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Fried Fish Platter",
+        "category": "Fried Dishes"
+      },
+      {
+        "url": "https://images.pexels.com/photos/28446446/pexels-photo-28446446.jpeg",
+        "alt": "Spicy Grilled Fish",
+        "category": "Spicy Specials"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1627884849895-9b1ace39c502",
+        "alt": "Seafood Platter",
+        "category": "Sharing Platters"
+      }
+    ],
+    "ambiance": [
+      {
+        "url": "https://images.unsplash.com/photo-1766832255363-c9f060ade8b0",
+        "alt": "Elegant dining tables"
+      },
+      {
+        "url": "https://images.pexels.com/photos/4997894/pexels-photo-4997894.jpeg",
+        "alt": "Dark moody dining room"
+      }
+    ]
+  },
+  "component_paths": {
+    "button": "src/components/ui/button.tsx",
+    "card": "src/components/ui/card.tsx",
+    "input": "src/components/ui/input.tsx",
+    "dialog": "src/components/ui/dialog.tsx",
+    "calendar": "src/components/ui/calendar.tsx",
+    "popover": "src/components/ui/popover.tsx",
+    "select": "src/components/ui/select.tsx",
+    "sonner": "src/components/ui/sonner.tsx"
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5px",
+    "common": {
+      "menu": "Menu",
+      "close": "X",
+      "fire": "Flame",
+      "time": "Clock",
+      "location": "MapPin",
+      "phone": "Phone",
+      "star": "Star",
+      "user": "User",
+      "calendar": "Calendar"
+    }
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Do not use white backgrounds. The app must be dark mode ONLY.",
+    "Use 'Playfair Display' for all H1, H2, H3 headings to establish the premium brand.",
+    "Implement the 'Bento Grid' for the menu. Do not create a simple list.",
+    "Use the provided image URLs. Do not leave placeholders.",
+    "Ensure the Navbar changes style on scroll (transparent -> solid).",
+    "For the Admin Dashboard, use a dense layout but keep the dark theme consistent.",
+    "Use Lucide React icons for all UI elements.",
+    "Add a 'Smoke' animation effect if possible in the Hero section using simple CSS or Framer Motion opacity layers."
+  ],
+  "universal_guidelines": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states separate good from extraordinary.",
+    "Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN."
+  ]
+}
